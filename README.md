@@ -2,7 +2,7 @@
 
 **Joice Souza Martins Santos** — Matemática, astrônoma amadora e pesquisadora independente (Brasil).
 
-Investigação exploratória sobre sinais, ruído, morfologia e astrometria em dados públicos do telescópio espacial SPHEREx.
+**Como distinguir, nas imagens do SPHEREx, a luz de uma fonte astronômica de um sinal produzido pelo ruído ou pelo detector?** O projeto investiga essa pergunta com dados públicos do telescópio. Estudamos como o brilho se distribui pelos pixels e com que precisão conseguimos localizar a fonte no céu.
 
 ## Organização
 
@@ -13,7 +13,13 @@ Investigação exploratória sobre sinais, ruído, morfologia e astrometria em d
 
 ## Experimento 017
 
-Uma exposição do detector 6, com 130 fontes para calibração e 130 para avaliação. O método de múltiplas células reduziu o erro de 29 fontes e aumentou o de 101. O controle Gaia não representa uma avaliação cega independente.
+**Quando o modelo reproduz melhor o brilho dos pixels, a posição estimada da fonte também fica mais próxima da posição de referência do catálogo Gaia?**
+
+Em uma exposição do detector 6, usamos 130 fontes para calibração e outras 130 para avaliação. Para cada fonte de avaliação, comparamos o ajuste original com o ajuste de múltiplas células. Medimos a qualidade do ajuste ao brilho pelo R² e o erro de posição pela distância angular corrigida até a referência Gaia.
+
+Com o ajuste de múltiplas células, o erro de posição aumentou em 101 fontes e diminuiu em 29. Em 45 das 130 fontes, o R² aumentou mais de 0,000001, corte usado para desconsiderar diferenças numéricas muito pequenas. **Em 42 dessas 45 fontes, o modelo reproduziu melhor o brilho, mas a posição estimada ficou mais distante da referência Gaia.**
+
+Esse resultado descreve a localização das fontes nessa exposição. A amostra foi selecionada com auxílio do Gaia, o que limita a independência do controle. Distinguir fontes de artefatos do detector continua sendo uma questão aberta.
 
 - [Métricas](resultados_017/metricas.csv)
 - [Ajustes individuais](resultados_017/ajustes_individuais.csv)
